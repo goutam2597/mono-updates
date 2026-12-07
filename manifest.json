@@ -5,10 +5,10 @@
             "version": "1.0.1",
             "from": "1.0.0",
             "path": "updates/mono-update-1.0.1.zip",
-            "sha256": "68465076205fe410cd35d7ca992498fee498384f0b75ce45d58705758183bc72",
-            "size": 202833,
+            "sha256": "7bb9e1ee3ae95d93a90b76ff8583221ec9c117414f0190766f13b62ca95c2374",
+            "size": 212643,
             "requires_dependencies": false,
-            "notes": "Dashboard redesign and live website visitor tracking.",
+            "notes": "Dashboard redesign, live website visitor tracking, and Update now shown immediately after checking.",
             "released_at": "2026-12-07"
         }
     ]
