@@ -1,0 +1,15 @@
+{
+    "latest": "1.0.1",
+    "updates": [
+        {
+            "version": "1.0.1",
+            "from": "1.0.0",
+            "path": "updates/mono-update-1.0.1.zip",
+            "sha256": "68465076205fe410cd35d7ca992498fee498384f0b75ce45d58705758183bc72",
+            "size": 202833,
+            "requires_dependencies": false,
+            "notes": "Dashboard redesign and live website visitor tracking.",
+            "released_at": "2026-12-07"
+        }
+    ]
+}
