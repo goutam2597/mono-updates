@@ -5,10 +5,10 @@
             "version": "1.0.1",
             "from": "1.0.0",
             "path": "updates/mono-update-1.0.1.zip",
-            "sha256": "08e70d6d8ea58cd9e47ee30d07196f8d940c90c3905497f727dd69f8c8ea2766",
-            "size": 219750,
+            "sha256": "dc862a2c9cebb0f26d3bc561908c7da53cec5737e450b5515ed181cc355f21f4",
+            "size": 221328,
             "requires_dependencies": false,
-            "notes": "Dashboard redesign, live website visitor tracking, immediate Update now after checks, and a fix for runs getting stuck on extract.",
+            "notes": "Dashboard redesign, live website visitor tracking, redesigned System Updates page, immediate Update now after checks, and stuck-run fixes.",
             "released_at": "2026-12-07"
         }
     ]
